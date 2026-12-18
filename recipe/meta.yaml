@@ -1,5 +1,5 @@
 {% set name = "awswrangler" %}
-{% set version = "3.18.0" %}
+{% set version = "3.19.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 0ee68e98a67fc8e26c76a5451474aed295a4e81253052bf5d175c49996b16398
+  sha256: b32cc35f72f812b120ac4339c582f9fadfd90713e2cdee6d8311f9629f3df6bf
 
 build:
   noarch: python
