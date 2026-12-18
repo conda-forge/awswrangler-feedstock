@@ -1,5 +1,6 @@
 {% set name = "awswrangler" %}
 {% set version = "3.19.0" %}
+{% set python_min = "3.11" %}
 
 package:
   name: {{ name|lower }}
@@ -54,7 +55,6 @@ requirements:
     - rdflib >=6.0.0,=6.0
     - deltalake >=0.18.0,<1.8.0
     - geopandas >=1.0.0,<2
-    - pyproj >=3.6,<3.7.2
     - pyiceberg >=0.7.0,<1
     # Distributed
     - modin >=0.31,<0.38
